@@ -27,6 +27,8 @@ header:
 
 ## Research Presentations
 
+"Fooled by Irrelevance: Quantifying and Mitigating the Influence of Non-Diagnostic Marketing Cues on AI Shopping Agents", ***Conference on Artificial Intelligence, Machine Learning, and Business Analytics***, Temple University, Philadelphia, PA. December, 2026.
+
 "From Frontier Models to Frugal Teams: Harnessing Domain Knowledge for Cost-Efficient Causal Discovery with AI Agents", ***Fisher AI in Business Conference***, Max M. Fisher College of Business, Ohio State University, Columbus, OH. October, 2026.
 
 "Fooled by Irrelevance: Measuring and Mitigating AI Shopping Agents' Use of Non-Diagnostic Attributes", ***Marketing Research Workshop, Warrington College of Business***, University of Florida, Gainesville, FL. August, 2026.
