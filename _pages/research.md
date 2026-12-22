@@ -10,13 +10,16 @@ header:
 ## Publications
 
 "Personalized Real-Time Incentives for Customer Service Agents: A Decision Support System", with Jia Li and Yong Tan. ***Information Systems Research***, Forthcoming. (UTD 24, FT 50) 
-
 <!-- 
 Available at <a href="https://ssrn.com/abstract=6187839" target="_blank">SSRN</a>.
 -->
 
-## Work in Progress
+## Working Papers
+
 "Quantifying and Mitigating the Influence of Non-Diagnostic Marketing Cues on AI Shopping Agents", with Amin Hosseininasab and Steven M. Shugan
+
+
+## Work in Progress
 
 "Inferring Long-Term Brand Marketing Impact from Short-Term Signals", with Mingzhang Yin
 - Supported by the <a href="https://www.msi.org/2026-causal-pathways-and-metrics-for-brand-equity-and-financial-impact/" target="_blank">Marketing Science Institute (MSI)–Adobe Initiative on Brand Equity and Financial Impact</a>
